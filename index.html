@@ -133,7 +133,13 @@ section { position:relative; z-index:1; min-height:100vh; padding:7rem 5rem 5rem
 .corner.bl { bottom:-1px; left:-1px; border-width:0 0 2px 2px; }
 .corner.br { bottom:-1px; right:-1px; border-width:0 2px 2px 0; }
 .hero-card-content { text-align:center; z-index:5; padding:1rem; }
-.hero-avatar { width:110px; height:110px; border-radius:50%; border:2px solid rgba(232,25,44,0.6); background:linear-gradient(135deg,rgba(232,25,44,0.4),rgba(26,58,107,0.6)); display:flex; align-items:center; justify-content:center; font-family:'Bebas Neue',cursive; font-size:2.5rem; color:white; margin:0 auto 1rem; box-shadow:0 0 25px rgba(232,25,44,0.3),inset 0 1px 0 rgba(255,255,255,0.2); }
+.hero-avatar { width:110px; height:110px; border-radius:50%; border:2px solid rgba(232,25,44,0.6); background:linear-gradient(135deg,rgba(232,25,44,0.4),rgba(26,58,107,0.6)); display:flex; align-items:center; justify-content:center; font-family:'Bebas Neue',cursive; font-size:2.5rem; color:white; margin:0 auto 1rem; box-shadow:0 0 25px rgba(232,25,44,0.3),inset 0 1px 0 rgba(255,255,255,0.2); overflow:hidden; }
+.hero-avatar img { 
+  width:100%; height:100%; 
+  object-fit:cover; 
+  border-radius:50%; 
+  display:block; 
+}
 .hero-card-name { font-family:'Orbitron',monospace; font-weight:700; font-size:.85rem; letter-spacing:2px; }
 .hero-card-sub { font-family:'Share Tech Mono',monospace; font-size:.62rem; color:rgba(0,212,255,0.8); letter-spacing:1px; margin-top:.5rem; line-height:1.7; }
 .hero-card-loc { margin-top:.8rem; font-size:.72rem; color:rgba(255,255,255,0.38); }
@@ -508,7 +514,7 @@ body.light-mode .eq-bar { background:linear-gradient(180deg,rgba(0,150,180,0.9),
       <div class="corner tl"></div><div class="corner tr"></div>
       <div class="corner bl"></div><div class="corner br"></div>
       <div class="hero-card-content">
-        <div class="hero-avatar">SK</div>
+        <div class="hero-avatar"><img src="photo.jpg" alt="Saipritam"/></div>
         <div class="hero-card-name">SAIPRITAM KANUNGO</div>
         <div class="hero-card-sub">Full-Stack Developer<br/>Game Developer</div>
         <div class="hero-card-loc">📍 Bhubaneswar, Odisha, India</div>
